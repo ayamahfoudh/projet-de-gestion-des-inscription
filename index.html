@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exam</title>
+    <script src="https://kit.fontawesome.com/fe5f2f9de0.js" crossorigin="anonymous"></script>
+    <style>
+        .hero {
+            background-image: url("image/photo.png");
+     width: 100%;
+         height: 150px;
+         object-fit: cover;
+         border-radius: 5px;
+          margin-bottom: 10px;
+        display: block;
+        background-size: cover;     
+  background-position: center;
+  color: white;
+  padding: 40px 25px;
+  border-radius: 10px;
+  margin: 12px 0;
+  
+}
+#hero2{
+       border-left: 5px solid y;
+
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #f5f5dc;
+    font-family: Arial;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #303846;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+header span {
+    color: #e6b64c;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    padding: 10px;
+}
+
+nav a:hover {
+    background-color: #e6b64c;
+    border-radius: 8px;
+}
+
+
+/* Main */
+.main {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.main > div:first-child {
+    width: 70%;
+}
+
+.main > div:last-child {
+    width: 30%;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+}
+
+.card-title {
+    background-color: #303846;
+    color: white;
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Activities */
+.activites {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.act {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    width: 33%;
+}
+
+.act:hover {
+    background-color: #fff4d6;
+}
+
+.emoji {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.act small {
+    display: block;
+    margin: 10px;
+}
+
+.badge {
+    background-color: #f5e2a8;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+/* Form */
+.row {
+    display: flex;
+    align-items: center;
+    margin: 15px;
+}
+
+.row label {
+    width: 25%;
+    font-weight: bold;
+}
+
+input, select {
+    padding: 12px;
+    width: 75%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input:focus, select:focus {
+    border-color: #e6b64c;
+    outline: none;
+}
+
+.btn {
+    background-color: #e6b64c;
+    color: #303846;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 25%;
+}
+
+.btn:hover {
+    background-color: #d49b27;
+}
+
+/* Resume */
+.resume {
+    text-align: center;
+    padding: 15px;
+}
+
+.big {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* Search */
+.search {
+    display: flex;
+    gap: 5px;
+}
+
+.search button {
+    background-color: #303846;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #f1f1e5;
+}
+
+tr:hover {
+    background-color: #fff4d6;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    header, .main {
+        flex-direction: column;
+    }
+
+    .main > div:first-child,
+    .main > div:last-child {
+        width: 100%;
+    }
+
+    .activites {
+        flex-direction: column;
+    }
+
+    .act {
+        width: 100%;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+}
+
+    </style>
+    
+</head>
+<body>
+ <header>
+<h1>📅 Gestionnaire <span>d'Inscription</span></h1>
+<nav><a href="#" class="active">Accueil</a><a href="#">Activités</a><a href="#">Participants</a><a href="#">ⓘ À propos</a></nav>
+</header>
+
+<div class="hero">
+    <div id="hero2">
+      <h2>Inscrivez-vous à <span>nos activités !</span></h2>
+<p>Découvrez nos événements et inscrivez-vous facilement.</p> 
+    </div>
+
+</div>
+
+<div class="main">
+<div>
+<div class="card">
+<div class="card-title"><i class="fa-solid fa-star fa-float" style="color: rgb(255, 212, 59);"></i> Nos Activités</div>
+<div class="activites">
+<div class="act"><div class="emoji"><i class="fa-solid fa-clapperboard fa-float" style="color: rgb(177, 151, 252);"></i></div><b>Festival du Film</b><small>📅 12 Janvier 2027</small><br><span class="badge">Culture</span></div>
+<div class="act"><div class="emoji"><i class="fa-solid fa-trophy fa-float" style="color: rgb(255, 212, 59);"></i></div><b>Tournoi de Jeux</b><small>📅 25 Janvier 2027</small><br><span class="badge">Sport</span></div>
+<div class="act"><div class="emoji"><i class="fa-solid fa-music fa-float" style="color: rgb(177, 151, 252);"></i></i></div><b>Concert Live</b><small>📅 02 Février 2027</small><br><span class="badge">Musique</span></div>
+</div>
+</div>
+<br>
+<div class="card">
+<div class="card-title"><i class="fa-solid fa-pen"></i> Formulaire d'inscription</div>
+<form id="form">
+<div class="row"><label>Nom complet :</label><input type="text" id="nom"  placeholder="👤 Votre nom..." required></div>
+<div class="row"><label>Âge :</label><input type="number" id="age" placeholder="📅 Votre âge..." required></div>
+<div class="row"><label>Activité :</label>
+<select id="activite" required>
+<option value="">Choisir une activité...</option>
+<option>Festival du Film</option>
+<option>Tournoi de Jeux</option>
+<option>Concert Live</option>
+</select></div>
+<button class="btn" type="submit">✓ S'inscrire</button>
+</form>
+</div>
+</div>
+
+<div>
+<div class="card">
+<div class="card-title">📊 Résumé</div>
+<div class="resume"><div style="font-size:40px"><i class="fa-solid fa-users"></i> <span class="big" id="total">0</span></div><p>Inscription(s) au total</p></div>
+</div>
+<br>
+<div class="card">
+<div class="card-title"><i class="fa-solid fa-magnifying-glass"></i> Rechercher un participant</div>
+<div class="search"><input type="text" id="search" placeholder="Entrez un nom..."><button onclick="filtrer()"><i class="fa-brands fa-sistrix" style="color: rgb(116, 192, 252);"></i></button></div>
+</div>
+</div>
+</div>
+
+<div class="card" style="margin-top:12px">
+<div class="card-title">☰ Liste des inscriptions</div>
+<table>
+<thead><tr><th>#</th><th>Nom</th><th>Âge</th><th>Activité</th><th>Date d'inscription</th><th>Action</th></tr></thead>
+<tbody id="liste"></tbody>
+</table>
+</div>
+<script>
+let total = 0;
+
+document.getElementById("form").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  let nom = document.getElementById("nom").value;
+  let age = document.getElementById("age").value;
+  let activite = document.getElementById("activite").value;
+  let date = new Date().toLocaleDateString("fr-FR");
+
+  total++;
+
+  document.getElementById("liste").innerHTML += `
+    <tr>
+      <td>${total}</td>
+      <td>${nom}</td>
+      <td>${age}</td>
+      <td><span class="badge">${activite}</span></td>
+      <td>${date}</td>
+      <td><button onclick="supprimer(this)">🗑 Supprimer</button></td>
+    </tr>`;
+
+  document.getElementById("total").textContent = total;
+  this.reset();
+});
+
+function supprimer(btn) {
+  btn.parentElement.parentElement.remove();
+  total--;
+  document.getElementById("total").textContent = total;
+}
+
+function filtrer() {
+  let mot = document.getElementById("search").value.toLowerCase();
+  let lignes = document.querySelectorAll("#liste tr");
+
+  lignes.forEach(function(ligne) {
+    if (ligne.textContent.toLowerCase().includes(mot)) {
+      ligne.style.display = "";
+    } else {
+      ligne.style.display = "none";
+    }
+  });
+}
+</script>
+
+    
+</body>
+</html>
